@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#1e1436">
+<title>Mason's Big Rescue</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+html,body{margin:0;height:100%;background:#1e1436;overflow:hidden;touch-action:none;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent;overscroll-behavior:none}
+canvas{position:absolute;display:block;touch-action:none}
+#rot{display:none;position:fixed;inset:0;background:#1e1436;color:#fff;font:600 26px Fredoka,system-ui,sans-serif;align-items:center;justify-content:center;text-align:center;z-index:5;padding:24px}
+@media (orientation:portrait) and (pointer:coarse){#rot{display:flex}}
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="rot">Turn the tablet sideways to play! ↻</div>
+<script src="core.js"></script>
+<script src="engine.js"></script>
+<script src="ui.js"></script>
+<script src="worlds/manifest.js"></script>
+</body>
+</html>
